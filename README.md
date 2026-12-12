@@ -1,2 +1,3 @@
-# kip-uniled-ld
-platform terintegrasi yang dirancang untuk mendigitalisasi, mengotomatisasi, dan meningkatkan akurasi proses seleksi beasiswa KIP Kuliah secara transparan, objektif, dan real-time.
+# SPK KIP Kuliah Universitas Lembah Dempo (Metode FDSS)
+
+Aplikasi Web Sistem Pendukung Keputusan KIP Kuliah berbasis Fuzzy Decision Support System dengan Database Relasional Real-Time dan 4 Portal Antarmuka Khusus.
