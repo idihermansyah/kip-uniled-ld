@@ -25,7 +25,7 @@ st.markdown("""
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
     html, body, [class*="css"] { font-family: 'Plus Jakarta Sans', sans-serif; }
-    
+
     .hero-header {
         background: linear-gradient(135deg, #0B192C 0%, #1E3E62 60%, #2C5364 100%);
         padding: 2rem 2.5rem;
